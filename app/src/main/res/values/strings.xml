@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">PresensiApp</string>
+    <string name="title_presensi">Presensi</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_exit">Keluar Aplikasi</string>
+    <string name="hint_keterangan">Keterangan</string>
+    <string name="dialog_title">Keluar</string>
+    <string name="dialog_message">Apakah Anda yakin ingin keluar?</string>
+    <string name="btn_yes">Ya</string>
+    <string name="btn_no">Tidak</string>
+</resources>
